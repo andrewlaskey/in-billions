@@ -411,5 +411,68 @@
     "sourceUrl": "https://www.newyorker.com/magazine/2025/08/18/the-number",
     "amount": 3.4,
     "category": 2
+  },
+  {
+    "title": "🏰 Mark Zuckerberg's Hawaii compound",
+    "description": "Estimated value of Mark Zuckerberg's private Hawaiian estate",
+    "sourceUrl": "https://www.architecturaldigest.com/story/mark-zuckerberg-quietly-added-1000-acres-to-his-kauai-compound",
+    "amount": 0.3,
+    "category": 2
+  },
+  {
+    "title": "💒 Jeff Bezos' Venice wedding",
+    "description": "Estimated cost of Jeff Bezos' wedding in Venice",
+    "sourceUrl": "https://www.newsweek.com/jeff-bezos-venice-wedding-was-relatively-cheap-2092162",
+    "amount": 0.056,
+    "category": 2
+  },
+  {
+    "title": "⚡️ IRA Clean Energy Tax Credits",
+    "description": "Investment from clean energy tax credits in the Inflation Reduction Act",
+    "sourceUrl": "https://cleanpower.org/resources/economy-wide-benefits-of-energy-tax-credits/",
+    "amount": 740,
+    "category": 3
+  },
+  {
+    "title": "🤑 Household income and savings from IRA",
+    "description": "Estimated household income and savings from the Inflation Reduction Act",
+    "sourceUrl": "https://cleanpower.org/resources/economy-wide-benefits-of-energy-tax-credits/",
+    "amount": 846,
+    "category": 2
+  },
+  {
+    "title": "🤑 Amount added to US GDP from IRA",
+    "description": "Estimated increase in US GDP from the Inflation Reduction Act",
+    "sourceUrl": "https://cleanpower.org/resources/economy-wide-benefits-of-energy-tax-credits/",
+    "amount": 1900,
+    "category": 3
+  },
+  {
+    "title": "😷 Annual health costs from fossil fuel pollution",
+    "description": "",
+    "amount": 820,
+    "category": 3,
+    "sourceUrl": "https://cleanpower.org/resources/economy-wide-benefits-of-energy-tax-credits/"   
+  },
+  {
+    "title": "💸 10 YR Impact of OBBBA to national debt",
+    "description": "Estimated impact of the One Big Beautiful Bill Act on the national debt",
+    "sourceUrl": "https://www.crfb.org/blogs/breaking-down-one-big-beautiful-bill",
+    "amount": 3000,
+    "category": 3
+  },
+  {
+    "title": "🗳️ Political contributions of billionaires 2010",
+    "description": "Pre-Citizens United political contributions by billionaires",
+    "sourceUrl": "https://americansfortaxfairness.org/billionaires-spending-39-times-federal-elections-since-citizens-united-supreme-court-decision-2010/",
+    "amount": 0.031,
+    "category": 2
+  },
+  {
+    "title": "🗳️ Political contributions of billionaires 2020",
+    "description": "Post-Citizens United political contributions by billionaires",
+    "sourceUrl": "https://americansfortaxfairness.org/billionaires-spending-39-times-federal-elections-since-citizens-united-supreme-court-decision-2010/",
+    "amount": 1.2,
+    "category": 2
   }
 ]
